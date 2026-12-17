@@ -1,0 +1,101 @@
+<!doctype html><html lang="bs"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>99 LIGHTS</title><style>*{box-sizing:border-box}body{margin:0;background:#080e18;color:#f4dfaa;font:17px system-ui}main{max-width:560px;margin:auto;padding:24px}h1{text-align:center;letter-spacing:7px}small{color:#c4b99e}button,select{font:inherit;color:inherit;background:#182331;border:1px solid #a68a50;border-radius:12px;padding:13px;margin:5px 0;width:100%;cursor:pointer}button:disabled{opacity:.6}button.gold{background:#e5c47c;color:#111827}section{border:1px solid #78643d;border-radius:22px;padding:20px;margin:18px 0;background:radial-gradient(ellipse at top,#25303b,#101722)}.arab{font-size:52px;text-align:center;padding:30px 0;animation:glow 3s infinite alternate}@keyframes glow{to{text-shadow:0 0 25px #e8c67b}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}.row{display:flex;gap:8px}.row>*{flex:1}progress{width:100%;accent-color:#e5c47c}h2,p{text-align:center}.good{border-color:#72d6a0;background:#174b36}.bad{border-color:#ef9c91;background:#512c2c}@media print{button,select,header{display:none}}</style><main><header><h1>99 LIGHTS</h1><p>أسماء الله الحسنى</p><div class="row"><button onclick="lang='bs';home()">Bosanski</button><button onclick="lang='en';home()">English</button></div></header><div id="app"></div></main><script>
+const raw=`الرحمن|Ar-Rahman|Svemilosni|The Most Compassionate
+الرحيم|Ar-Rahim|Milostivi|The Most Merciful
+الملك|Al-Malik|Vladar|The Sovereign
+القدوس|Al-Quddus|Presveti|The Most Holy
+السلام|As-Salam|Izvor mira|The Source of Peace
+المؤمن|Al-Mumin|Darovatelj sigurnosti|The Giver of Security
+المهيمن|Al-Muhaymin|Nadzornik|The Guardian
+العزيز|Al-Aziz|Silni|The Almighty
+الجبار|Al-Jabbar|Onaj koji sve nadvladava|The Compeller
+المتكبر|Al-Mutakabbir|Uzvišeni|The Supremely Great
+الخالق|Al-Khaliq|Stvoritelj|The Creator
+البارئ|Al-Bari|Začetnik stvaranja|The Originator
+المصور|Al-Musawwir|Oblikovatelj|The Fashioner
+الغفار|Al-Ghaffar|Onaj koji mnogo prašta|The Oft-Forgiving
+القهار|Al-Qahhar|Svepokoritelj|The Subduer
+الوهاب|Al-Wahhab|Darovatelj|The Bestower
+الرزاق|Ar-Razzaq|Opskrbitelj|The Provider
+الفتاح|Al-Fattah|Onaj koji otvara|The Opener
+العليم|Al-Alim|Sveznajući|The All-Knowing
+القابض|Al-Qabid|Onaj koji uskraćuje|The Withholder
+الباسط|Al-Basit|Onaj koji proširuje|The Expander
+الخافض|Al-Khafid|Onaj koji spušta|The Abaser
+الرافع|Ar-Rafi|Onaj koji uzdiže|The Exalter
+المعز|Al-Muizz|Onaj koji daje čast|The Giver of Honor
+المذل|Al-Mudhill|Onaj koji ponižava|The Humiliator
+السميع|As-Sami|Onaj koji sve čuje|The All-Hearing
+البصير|Al-Basir|Onaj koji sve vidi|The All-Seeing
+الحكم|Al-Hakam|Sudija|The Judge
+العدل|Al-Adl|Pravedni|The Just
+اللطيف|Al-Latif|Blagi|The Subtle
+الخبير|Al-Khabir|O svemu obaviješteni|The All-Aware
+الحليم|Al-Halim|Blagi i suzdržani|The Forbearing
+العظيم|Al-Azim|Veličanstveni|The Magnificent
+الغفور|Al-Ghafur|Onaj koji obilno prašta|The All-Forgiving
+الشكور|Ash-Shakur|Onaj koji obilno nagrađuje|The Appreciative
+العلي|Al-Aliyy|Svevišnji|The Most High
+الكبير|Al-Kabir|Veliki|The Great
+الحفيظ|Al-Hafiz|Čuvar|The Preserver
+المقيت|Al-Muqit|Održavatelj|The Sustainer
+الحسيب|Al-Hasib|Onaj koji obračunava|The Reckoner
+الجليل|Al-Jalil|Veličanstveni u uzvišenosti|The Majestic
+الكريم|Al-Karim|Plemeniti|The Generous
+الرقيب|Ar-Raqib|Budni nadzornik|The Watchful
+المجيب|Al-Mujib|Onaj koji se odaziva|The Responsive
+الواسع|Al-Wasi|Sveobuhvatni|The All-Encompassing
+الحكيم|Al-Hakim|Mudri|The All-Wise
+الودود|Al-Wadud|Onaj koji voli|The Loving
+المجيد|Al-Majid|Slavni|The Glorious
+الباعث|Al-Baith|Onaj koji proživljava|The Resurrector
+الشهيد|Ash-Shahid|Svjedok|The Witness
+الحق|Al-Haqq|Istina|The Truth
+الوكيل|Al-Wakil|Pouzdani zaštitnik|The Trustee
+القوي|Al-Qawiyy|Snažni|The Strong
+المتين|Al-Matin|Čvrsti|The Firm
+الولي|Al-Waliyy|Zaštitnik|The Protecting Friend
+الحميد|Al-Hamid|Hvale dostojni|The Praiseworthy
+المحصي|Al-Muhsi|Onaj koji sve broji|The Enumerator
+المبدئ|Al-Mubdi|Onaj koji započinje stvaranje|The Initiator
+المعيد|Al-Muid|Onaj koji ponovo stvara|The Restorer
+المحيي|Al-Muhyi|Onaj koji daje život|The Giver of Life
+المميت|Al-Mumit|Onaj koji daje smrt|The Bringer of Death
+الحي|Al-Hayy|Vječno živi|The Ever-Living
+القيوم|Al-Qayyum|Samopostojeći održavatelj|The Self-Sustaining
+الواجد|Al-Wajid|Onaj kojem ništa ne nedostaje|The Finder
+الماجد|Al-Maajid|Preuzvišeni|The Noble
+الواحد|Al-Wahid|Jedini|The One
+الأحد|Al-Ahad|Jedinstveni|The Unique
+الصمد|As-Samad|Utočište svima|The Eternal Refuge
+القادر|Al-Qadir|Svemoćni|The Able
+المقتدر|Al-Muqtadir|Onaj koji sve može|The Omnipotent
+المقدم|Al-Muqaddim|Onaj koji unapređuje|The Advancer
+المؤخر|Al-Muakhkhir|Onaj koji odgađa|The Delayer
+الأول|Al-Awwal|Prvi|The First
+الآخر|Al-Akhir|Posljednji|The Last
+الظاهر|Az-Zahir|Očiti|The Manifest
+الباطن|Al-Batin|Skriveni|The Hidden
+الوالي|Al-Wali|Upravitelj|The Governor
+المتعالي|Al-Mutaali|Najuzvišeniji|The Most Exalted
+البر|Al-Barr|Dobročinitelj|The Source of Goodness
+التواب|At-Tawwab|Onaj koji prima pokajanje|The Accepter of Repentance
+المنتقم|Al-Muntaqim|Onaj koji pravedno kažnjava|The Avenger
+العفو|Al-Afuww|Onaj koji briše grijehe|The Pardoner
+الرؤوف|Ar-Rauf|Samilosni|The Kind
+مالك الملك|Malik-ul-Mulk|Vlasnik sve vlasti|Owner of Sovereignty
+ذو الجلال والإكرام|Dhul-Jalali wal-Ikram|Gospodar veličanstva i plemenitosti|Lord of Majesty and Honor
+المقسط|Al-Muqsit|Onaj koji postupa pravično|The Equitable
+الجامع|Al-Jami|Onaj koji okuplja|The Gatherer
+الغني|Al-Ghaniyy|Neovisni|The Self-Sufficient
+المغني|Al-Mughni|Onaj koji obogaćuje|The Enricher
+المانع|Al-Mani|Onaj koji sprečava|The Preventer
+الضار|Ad-Darr|Onaj koji određuje nevolju|The Distresser
+النافع|An-Nafi|Onaj koji daje korist|The Benefactor
+النور|An-Nur|Svjetlost|The Light
+الهادي|Al-Hadi|Upućivač|The Guide
+البديع|Al-Badi|Neusporedivi Stvoritelj|The Incomparable Originator
+الباقي|Al-Baqi|Vječni|The Everlasting
+الوارث|Al-Warith|Nasljednik svega|The Inheritor
+الرشيد|Ar-Rashid|Onaj koji ispravno upućuje|The Guide to Right Conduct
+الصبور|As-Sabur|Neizmjerno strpljivi|The Patient`;
+const d=raw.split('\n').map(x=>x.split('|')),app=document.querySelector('#app');let lang='bs',i=0,queue=[],pos=0,score=0,locked=false,reverse=false;let state={known:[],missed:[],points:0};try{state=JSON.parse(localStorage.getItem('99lights'))||state}catch(e){}const t=(a,b)=>lang==='bs'?a:b,m=j=>d[j][lang==='bs'?2:3],save=()=>{try{localStorage.setItem('99lights',JSON.stringify(state))}catch(e){}};function btn(s,f,c=''){return `<button class="${c}" onclick="${f}">${s}</button>`}function home(){document.documentElement.lang=lang;app.innerHTML=`<section><p>${t('Naučeno','Learned')}: ${state.known.length}/99 · ${state.points} ${t('bodova','points')}</p><progress max="99" value="${state.known.length}"></progress>${btn(t('Uči 99 imena','Learn 99 names'),'learn()','gold')}${btn(t('Dnevni izazov','Daily challenge'),'daily()')}${btn(t('Svih 99 pitanja','All 99 questions'),'start(d.map((_,j)=>j))')}${btn(t('Ponovi greške','Review mistakes')+' ('+state.missed.length+')','start(state.missed.slice())')}${btn(t('Potvrda o učenju','Learning certificate'),'cert()')}<h3>${t('Nivoi','Levels')}</h3>${Array.from({length:10},(_,k)=>btn(`${t('Nivo','Level')} ${k+1} · ${k*10+1}–${Math.min(99,k*10+10)}`,`start(Array.from({length:${k===9?9:10}},(_,j)=>j+${k*10}))`)).join('')}</section><small>${t('Tradicionalna lista; sažeta značenja, ne potpuna teološka tumačenja.','Traditional list; brief meanings, not full theological explanations.')}</small>`}function learn(){app.innerHTML=`<section><p>${i+1}/99</p><div class="arab" lang="ar">${d[i][0]}</div><h2>${d[i][1]}</h2><p>${m(i)}</p>${btn(t('Poslušaj (sistemski glas)','Listen (device voice)'),'speak()')}${btn(state.known.includes(i)?t('✓ Naučeno','✓ Learned'):t('Označi kao naučeno','Mark learned'),'mark()','gold')}<div class="row">${btn('‹','i=(i+98)%99;learn()')}${btn('›','i=(i+1)%99;learn()')}</div><select onchange="i=+this.value;learn()">${d.map((x,j)=>`<option value="${j}" ${j===i?'selected':''}>${j+1}. ${x[1]}</option>`).join('')}</select>${btn(t('Meni','Menu'),'home()')}</section>`}function mark(){if(!state.known.includes(i))state.known.push(i);save();learn()}function speak(){if(!('speechSynthesis'in window)){alert(t('Glas nije dostupan.','Voice unavailable.'));return}let v=speechSynthesis.getVoices().find(v=>v.lang.startsWith('ar'));if(!v){alert(t('Arapski glas nije dostupan na uređaju.','Arabic voice unavailable on this device.'));return}let u=new SpeechSynthesisUtterance(d[i][0]);u.voice=v;u.lang=v.lang;u.rate=.75;speechSynthesis.speak(u)}function shuffle(a){for(let j=a.length-1;j>0;j--){let k=Math.floor(Math.random()*(j+1));[a[j],a[k]]=[a[k],a[j]]}return a}function daily(){let n=Math.floor(Date.now()/86400000)%99;start(Array.from({length:5},(_,j)=>(n+j*19)%99))}function start(a){if(!a.length){alert(t('Nema pitanja za ponavljanje.','No questions to review.'));return}queue=shuffle(a);pos=score=0;question()}function question(){if(pos>=queue.length){app.innerHTML=`<section><h2>${t('Rezultat','Result')}</h2><p>${score}/${queue.length}</p>${btn(t('Ponovi greške','Review mistakes'),'start(state.missed.slice())')}${btn(t('Meni','Menu'),'home()','gold')}</section>`;return}locked=false;i=queue[pos];reverse=Math.random()<.5;let pool=shuffle(d.map((_,j)=>j).filter(j=>j!==i&&m(j)!==m(i)));let choices=shuffle([i,...pool.slice(0,3)]);app.innerHTML=`<section><p>${pos+1}/${queue.length} · ${score} ✓</p><progress max="${queue.length}" value="${pos}"></progress><p>${reverse?t('Koje ime odgovara značenju?','Which name matches this meaning?'):t('Šta znači ovo ime?','What does this name mean?')}</p>${reverse?`<h2>${m(i)}</h2>`:`<div class="arab" lang="ar">${d[i][0]}</div><h2>${d[i][1]}</h2>`}${choices.map(j=>`<button data-j="${j}" onclick="answer(${j})">${reverse?d[j][1]:m(j)}</button>`).join('')}<p id="feedback" aria-live="polite"></p><div id="next"></div>${btn(t('Meni','Menu'),'home()')}</section>`}function answer(j){if(locked)return;locked=true;document.querySelectorAll('[data-j]').forEach(b=>{b.disabled=true;if(+b.dataset.j===i)b.classList.add('good');else if(+b.dataset.j===j)b.classList.add('bad')});if(j===i){score++;state.points+=10;state.missed=state.missed.filter(x=>x!==i);if(!state.known.includes(i))state.known.push(i)}else if(!state.missed.includes(i))state.missed.push(i);save();document.querySelector('#feedback').textContent=(j===i?t('Tačno! ','Correct! '):t('Tačan odgovor: ','Correct answer: '))+d[i][1]+' — '+m(i);document.querySelector('#next').innerHTML=btn(t('Sljedeće','Next'),'pos++;question()','gold')}function cert(){app.innerHTML=`<section><h2>${t('Potvrda o učenju','Learning certificate')}</h2><p>99 LIGHTS</p><p>${state.known.length}/99 ${t('naučenih imena','names learned')}</p><p>${t('Lična evidencija, nije službeni certifikat.','Personal record, not an accredited certificate.')}</p>${btn(t('Štampaj','Print'),'window.print()')}${btn(t('Meni','Menu'),'home()')}</section>`}home();</script></html>
